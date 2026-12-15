@@ -261,13 +261,13 @@ function UserMenu() {
             {(isClerk || isAdmin) && (
               <Link href="/desk" onClick={() => setOpen(false)}
                 className="flex items-center gap-2.5 px-4 py-2 text-sm text-primary hover:text-primary-active hover:bg-surface-soft transition-colors">
-                <ClipboardList size={14} /> Sales Desk
+                <ClipboardList size={14} /> Desk
               </Link>
             )}
             {(isReader || isAdmin) && (
               <Link href="/dashboard" onClick={() => setOpen(false)}
                 className="flex items-center gap-2.5 px-4 py-2 text-sm text-primary hover:text-primary-active hover:bg-surface-soft transition-colors">
-                <BarChart3 size={14} /> Business Dashboard
+                <BarChart3 size={14} /> Dashboard
               </Link>
             )}
             {isAdmin && (
@@ -416,12 +416,12 @@ function NavInner({ onClose }: { onClose?: () => void }) {
               <Link href="/account/wishlist" className="py-3 text-lg font-medium text-ink border-b border-hairline" onClick={close}>Wishlist</Link>
               {(staff.isClerk || staff.isAdmin) && (
                 <Link href="/desk" className="py-3 text-lg font-medium text-primary border-b border-hairline flex items-center gap-2" onClick={close}>
-                  <ClipboardList size={18} /> Sales Desk
+                  <ClipboardList size={18} /> Desk
                 </Link>
               )}
               {(staff.isReader || staff.isAdmin) && (
                 <Link href="/dashboard" className="py-3 text-lg font-medium text-primary border-b border-hairline flex items-center gap-2" onClick={close}>
-                  <BarChart3 size={18} /> Business Dashboard
+                  <BarChart3 size={18} /> Dashboard
                 </Link>
               )}
               {staff.isAdmin && (
