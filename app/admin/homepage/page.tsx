@@ -34,6 +34,8 @@ export default function AdminHomepage() {
   const [showPopupForm,  setShowPopupForm]  = useState(false);
   const [popupForm,      setPopupForm]      = useState(BLANK_POPUP);
   const [addFeaturedId,  setAddFeaturedId]  = useState("");
+  // Which part of the catalogue the featured picker draws from.
+  const [featuredKind,   setFeaturedKind]   = useState<"book" | "other">("book");
   const [saving,         setSaving]         = useState(false);
   const fileRef0 = useRef<HTMLInputElement>(null);
   const fileRef1 = useRef<HTMLInputElement>(null);
@@ -69,6 +71,11 @@ export default function AdminHomepage() {
       setLoading(false);
     });
   }, []);
+
+  // Books vs everything else (gifts, ladies, gents, other), minus what's already featured.
+  const featuredOptions = products.filter(p =>
+    (featuredKind === "book" ? p.type === "book" : p.type !== "book") &&
+    !featured.some(f => f.product.id === p.id));
 
   const bannerAtSlot = (slotIndex: number) => banners.find(b => b.position === slotIndex) ?? null;
 
@@ -306,14 +313,22 @@ export default function AdminHomepage() {
           <h2 className="text-base font-medium text-on-dark">Featured Products</h2>
           <div className="flex items-center gap-2">
             <select
-              value={addFeaturedId}
-              onChange={e => setAddFeaturedId(e.target.value)}
+              value={featuredKind}
+              onChange={e => { setFeaturedKind(e.target.value as "book" | "other"); setAddFeaturedId(""); }}
+              aria-label="Product source"
               className="h-8 px-2 text-xs bg-surface-dark-elevated border border-white/10 rounded-md text-on-dark focus:outline-none focus:border-primary"
             >
-              <option value="">Select product…</option>
-              {products
-                .filter(p => !featured.some(f => f.product.id === p.id))
-                .map(p => <option key={p.id} value={p.id}>{p.title}</option>)}
+              <option value="book">Books</option>
+              <option value="other">Other products</option>
+            </select>
+            <select
+              value={addFeaturedId}
+              onChange={e => setAddFeaturedId(e.target.value)}
+              aria-label="Product to feature"
+              className="h-8 max-w-[16rem] px-2 text-xs bg-surface-dark-elevated border border-white/10 rounded-md text-on-dark focus:outline-none focus:border-primary"
+            >
+              <option value="">{featuredKind === "book" ? "Select book…" : "Select product…"}</option>
+              {featuredOptions.map(p => <option key={p.id} value={p.id}>{p.title}</option>)}
             </select>
             <button onClick={addFeatured} disabled={!addFeaturedId || saving}
               className="h-8 px-3 text-xs bg-primary text-on-primary rounded-md flex items-center gap-1.5 hover:bg-primary-active transition-colors disabled:opacity-60">

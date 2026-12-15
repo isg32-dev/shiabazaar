@@ -1,7 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { LayoutDashboard, ShoppingBag, School, Truck, Warehouse, Globe, Layers } from "lucide-react";
+import { LayoutDashboard, ShoppingBag, School, Truck, Warehouse, ListOrdered, Layers } from "lucide-react";
 import { signOut as authSignOut } from "@/lib/auth/session";
 import DashboardShell, { type NavGroup } from "@/components/layout/DashboardShell";
 import type { PanelTheme } from "@/lib/panel-theme-shared";
@@ -39,9 +39,9 @@ const groups: NavGroup[] = [
     ],
   },
   {
-    label: "Online",
+    label: "All orders",
     items: [
-      { href: "/desk/online", label: "Orders", Icon: Globe },
+      { href: "/desk/orders", label: "Orders", Icon: ListOrdered },
     ],
   },
 ];
