@@ -10,7 +10,7 @@ export default function NewSalePage() {
       <Link prefetch={false} href="/desk/sales" className="inline-flex items-center gap-1 text-xs text-on-dark-soft hover:text-on-dark mb-4 transition-colors">
         <ChevronLeft size={13} /> Back to sales
       </Link>
-      <h1 className="text-2xl font-semibold text-on-dark mb-6">New Offline Sale</h1>
+      <h1 className="text-2xl font-semibold text-on-dark mb-6">New Sale</h1>
       <SaleForm mode="new" />
     </div>
   );
