@@ -57,8 +57,8 @@ const groups: NavGroup[] = [
   {
     label: "Staff areas",
     items: [
-      { href: "/desk", label: "Clerk Desk", Icon: ClipboardList },
-      { href: "/dashboard", label: "BI Dashboard", Icon: BarChart3 },
+      { href: "/desk", label: "Sales Desk", Icon: ClipboardList },
+      { href: "/dashboard", label: "Business Dashboard", Icon: BarChart3 },
       { href: "/desk/review", label: "Review products", Icon: Layers },
     ],
   },

@@ -10,7 +10,7 @@ const groups: NavGroup[] = [
   {
     label: null,
     items: [
-      { href: "/desk", label: "Dashboard", Icon: LayoutDashboard },
+      { href: "/desk", label: "Overview", Icon: LayoutDashboard },
     ],
   },
   {
@@ -55,7 +55,7 @@ export default function DeskShell({ children, theme }: { children: React.ReactNo
   }
 
   return (
-    <DashboardShell groups={groups} badge="Desk" activeBase="/desk" onSignOut={signOut} theme={theme}>
+    <DashboardShell groups={groups} badge="Sales Desk" activeBase="/desk" onSignOut={signOut} theme={theme}>
       {children}
     </DashboardShell>
   );

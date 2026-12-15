@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ChevronLeft } from "lucide-react";
 import SaleForm from "../SaleForm";
 
-export const metadata = { title: "Desk — New Sale" };
+export const metadata = { title: "Sales Desk — New Sale" };
 
 export default function NewSalePage() {
   return (

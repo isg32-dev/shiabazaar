@@ -5,7 +5,7 @@ import { db } from "@/lib/db";
 import type { Metadata } from "next";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Desk — Dashboard" };
+export const metadata: Metadata = { title: "Sales Desk — Overview" };
 
 const LOW_STOCK = 3;
 
@@ -82,7 +82,7 @@ export default async function DeskDashboard() {
     <div className="px-8 py-8 text-on-dark">
       <div className="flex items-center justify-between mb-8">
         <div>
-          <h1 className="text-2xl font-semibold text-on-dark">Desk</h1>
+          <h1 className="text-2xl font-semibold text-on-dark">Sales Desk</h1>
           <p className="text-sm text-on-dark-soft mt-0.5">
             {new Date().toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" })}
           </p>

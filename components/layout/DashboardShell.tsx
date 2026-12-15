@@ -12,7 +12,7 @@ export type NavGroup = { label: string | null; items: NavItem[] };
 type Props = {
   /** Nav groups rendered in the sidebar, in order. */
   groups: NavGroup[];
-  /** Small uppercase badge under the wordmark, e.g. "Admin" or "Desk". */
+  /** Small uppercase badge under the wordmark, e.g. "Admin" or "Sales Desk". */
   badge: string;
   /** Where the brand link points. */
   homeHref?: string;

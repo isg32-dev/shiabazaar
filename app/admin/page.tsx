@@ -24,7 +24,7 @@ const STATUS_COLOR: Record<string, string> = {
 
 export default async function AdminDashboard() {
   await requireAdminPage();
-  // Storefront metrics only — offline sales and school issues live on the clerk desk.
+  // Storefront metrics only — offline sales and school issues live on the Sales Desk.
   const online = { channel: "online" as const };
 
   const [orderCount, productCount, userCount, revenueAgg, recentOrders, topItemsRaw, outOfStock] =

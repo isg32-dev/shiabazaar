@@ -68,7 +68,7 @@ export default function DashboardAreaShell({ children, theme }: { children: Reac
   }
 
   return (
-    <DashboardShell groups={groups} badge="Dashboard" activeBase="/dashboard" onSignOut={signOut} theme={theme}>
+    <DashboardShell groups={groups} badge="Business Dashboard" activeBase="/dashboard" onSignOut={signOut} theme={theme}>
       {children}
     </DashboardShell>
   );
