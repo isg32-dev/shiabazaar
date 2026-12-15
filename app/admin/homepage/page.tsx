@@ -13,10 +13,10 @@ type ProductOption = { id: string; title: string; type: string };
 const BLANK_POPUP = { title: "", code: "", trigger: "page_load", delayMs: 3000 };
 
 const HERO_SLOTS = [
-  { label: "Main Banner",  position: 0 },
-  { label: "Sub-banner 1", position: 1 },
-  { label: "Sub-banner 2", position: 2 },
-  { label: "Sub-banner 3", position: 3 },
+  { label: "Slide 1",  position: 0 },
+  { label: "Slide 2", position: 1 },
+  { label: "Slide 3", position: 2 },
+  { label: "Slide 4", position: 3 },
 ] as const;
 
 export default function AdminHomepage() {
