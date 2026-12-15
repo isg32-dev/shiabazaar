@@ -61,7 +61,7 @@ export default function DeskSales() {
           <h1 className="text-2xl font-semibold text-on-dark">Offline Sales</h1>
           <p className="text-sm text-on-dark-soft mt-0.5">Walk-in sales recorded at the desk</p>
         </div>
-        <Link prefetch={false} href="/desk/sales/new" className="h-9 px-4 bg-primary text-white text-sm font-medium rounded-md flex items-center gap-2 hover:bg-primary-active transition-colors">
+        <Link prefetch={false} href="/desk/sales/new" className="h-9 px-4 bg-primary text-on-primary text-sm font-medium rounded-md flex items-center gap-2 hover:bg-primary-active transition-colors">
           <Plus size={14} /> New Sale
         </Link>
       </div>

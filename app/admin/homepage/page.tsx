@@ -247,7 +247,7 @@ export default function AdminHomepage() {
                   {banner?.imageUrl ? (
                     <Image src={banner.imageUrl} alt={label} fill className="object-cover" sizes="400px" />
                   ) : (
-                    <ImageIcon size={28} className="text-white/20" />
+                    <ImageIcon size={28} className="text-on-primary/20" />
                   )}
                   {isUploading && (
                     <div className="absolute inset-0 bg-black/60 flex items-center justify-center gap-2 text-on-dark text-sm">
@@ -263,7 +263,7 @@ export default function AdminHomepage() {
                       <input ref={fileRefs[position]} type="file" accept="image/*" className="hidden"
                         onChange={e => { const f = e.target.files?.[0]; if (f) uploadHeroImage(position, f); e.target.value = ""; }} />
                       <button onClick={() => fileRefs[position].current?.click()} disabled={isUploading}
-                        className="h-7 px-3 text-xs bg-primary text-white rounded flex items-center gap-1.5 hover:bg-primary-active transition-colors disabled:opacity-60">
+                        className="h-7 px-3 text-xs bg-primary text-on-primary rounded flex items-center gap-1.5 hover:bg-primary-active transition-colors disabled:opacity-60">
                         <Upload size={11} /> {banner?.imageUrl ? "Replace" : "Upload"}
                       </button>
                       {banner?.imageUrl && (
@@ -316,7 +316,7 @@ export default function AdminHomepage() {
                 .map(p => <option key={p.id} value={p.id}>{p.title}</option>)}
             </select>
             <button onClick={addFeatured} disabled={!addFeaturedId || saving}
-              className="h-8 px-3 text-xs bg-primary text-white rounded-md flex items-center gap-1.5 hover:bg-primary-active transition-colors disabled:opacity-60">
+              className="h-8 px-3 text-xs bg-primary text-on-primary rounded-md flex items-center gap-1.5 hover:bg-primary-active transition-colors disabled:opacity-60">
               <Plus size={12} /> Add
             </button>
           </div>
@@ -374,7 +374,7 @@ export default function AdminHomepage() {
                 .map(p => <option key={p.id} value={p.id}>{p.title}</option>)}
             </select>
             <button onClick={addPopularBook} disabled={!addPopularId || saving}
-              className="h-8 px-3 text-xs bg-primary text-white rounded-md flex items-center gap-1.5 hover:bg-primary-active transition-colors disabled:opacity-60">
+              className="h-8 px-3 text-xs bg-primary text-on-primary rounded-md flex items-center gap-1.5 hover:bg-primary-active transition-colors disabled:opacity-60">
               <Plus size={12} /> Add
             </button>
           </div>
@@ -420,7 +420,7 @@ export default function AdminHomepage() {
       <section>
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-base font-medium text-on-dark">Popups</h2>
-          <button onClick={() => setShowPopupForm(v => !v)} className="h-8 px-3 text-xs bg-primary text-white rounded-md flex items-center gap-1.5 hover:bg-primary-active transition-colors">
+          <button onClick={() => setShowPopupForm(v => !v)} className="h-8 px-3 text-xs bg-primary text-on-primary rounded-md flex items-center gap-1.5 hover:bg-primary-active transition-colors">
             <Plus size={12} /> Add Popup
           </button>
         </div>
@@ -440,7 +440,7 @@ export default function AdminHomepage() {
             </div>
             <div className="flex gap-2">
               <button onClick={savePopup} disabled={saving || !popupForm.title}
-                className="h-8 px-4 text-xs bg-primary text-white rounded-md hover:bg-primary-active transition-colors disabled:opacity-60">
+                className="h-8 px-4 text-xs bg-primary text-on-primary rounded-md hover:bg-primary-active transition-colors disabled:opacity-60">
                 {saving ? "Saving…" : "Save Popup"}
               </button>
               <button onClick={() => setShowPopupForm(false)} className="h-8 px-4 text-xs border border-white/10 text-on-dark-soft rounded-md hover:text-on-dark transition-colors">

@@ -87,7 +87,7 @@ export default async function DeskDashboard() {
             {new Date().toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" })}
           </p>
         </div>
-        <Link prefetch={false} href="/desk/sales/new" className="h-9 px-4 bg-primary text-white text-sm font-medium rounded-md flex items-center gap-2 hover:bg-primary-active transition-colors">
+        <Link prefetch={false} href="/desk/sales/new" className="h-9 px-4 bg-primary text-on-primary text-sm font-medium rounded-md flex items-center gap-2 hover:bg-primary-active transition-colors">
           <ShoppingBag size={14} /> New Sale
         </Link>
       </div>

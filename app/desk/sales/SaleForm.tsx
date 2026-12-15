@@ -139,7 +139,7 @@ export default function SaleForm({
         </button>
         <button
           onClick={submit} disabled={saving || lines.length === 0}
-          className="h-9 px-5 bg-primary text-white text-sm font-medium rounded-md hover:bg-primary-active transition-colors disabled:opacity-50"
+          className="h-9 px-5 bg-primary text-on-primary text-sm font-medium rounded-md hover:bg-primary-active transition-colors disabled:opacity-50"
         >
           {saving ? "Saving…" : mode === "new" ? "Record sale" : "Save changes"}
         </button>
