@@ -451,7 +451,7 @@ export function Navbar() {
   const pathname = usePathname();
   if (pathname === "/") return null;
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 h-16 bg-canvas border-b border-hairline">
+    <header data-layout-nav className="fixed top-0 left-0 right-0 z-50 h-16 bg-canvas border-b border-hairline">
       <NavInner />
     </header>
   );

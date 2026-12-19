@@ -278,3 +278,9 @@
   );
   opacity: 0.4;
 }
+
+/* The homepage has its own brand header and navbar. Whenever that content is on
+   screen, hide the layout's fixed bar and spacer, even if usePathname() disagrees. */
+body:has(#brand-header) [data-layout-nav] {
+  display: none;
+}
